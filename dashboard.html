@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Security Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container dashboard">
+        <h1>Security Dashboard</h1>
+        <h2>Welcome, {{ user.username }}!</h2>
+        <p>Email: {{ user.email }}</p>
+        <div class="status">
+            <h3>Authentication Successful</h3>
+            <p>Password verification: Successful</p>
+            <p>Two-Factor Authentication: Verified</p>
+            <p>Account Status: Active</p>
+        </div>
+        <a class="logout" href="/logout">Logout</a>
+    </div>
+</body>
+</html>
